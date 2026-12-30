@@ -72,13 +72,6 @@ app.innerHTML = `
         <div id="errorBox" class="error-box hidden" role="alert"></div>
       </section>
 
-      <section class="info-grid">
-        <article class="info-card"><div class="info-number">01</div><h3>글꼴을 윤곽선으로</h3><p>문자 모양을 벡터 선으로 변환해 출력 환경의 글꼴 설치 여부에 덜 의존하도록 만듭니다.</p></article>
-        <article class="info-card"><div class="info-number">02</div><h3>원본은 그대로</h3><p>원본 파일은 수정하지 않습니다. 변환 결과는 별도 파일로 내려받습니다.</p></article>
-        <article class="info-card"><div class="info-number">03</div><h3>일괄 처리</h3><p>여러 PDF를 한 번에 처리하고, 결과를 개별 파일 또는 ZIP으로 저장합니다.</p></article>
-      </section>
-
-      <aside class="warning"><strong>출력 전 확인</strong><span>변환 후 텍스트 선택·검색·편집은 불가능해집니다. 비트맵 글꼴은 이미지로 남을 수 있으며, 투명도·색상·문서 정보가 달라질 수 있습니다. 인쇄 전 결과물을 반드시 열어 확인하고 원본 PDF를 보관하세요.</span></aside>
     </main>
 
     <footer><span>OUTLINE STUDIO · INTERNAL WORKSPACE</span><a href="https://github.com/alam00000/bentopdf-gs-wasm" target="_blank" rel="noreferrer">변환 엔진 및 라이선스 정보 ↗</a></footer>
