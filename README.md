@@ -86,3 +86,5 @@ Ghostscript의 재생성 과정에서 일부 PDF의 투명도, 색상, 문서 �
 - JSZip: MIT License
 
 이 저장소의 애플리케이션 코드도 AGPL-3.0으로 배포하는 것을 권장합니다. 법률 자문은 아닙니다.
+
+Cloudflare 환경변수 적용을 위한 재배포
